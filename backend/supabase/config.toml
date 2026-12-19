@@ -1,0 +1,19 @@
+project_id = "sokolink-production-v2"
+
+[api]
+enabled = true
+port = 54321
+
+[db]
+port = 54322
+
+[auth]
+enabled = true
+enable_signup = true
+
+[auth.email]
+enable_signup = true
+enable_confirmations = false
+
+[functions.public-contact]
+verify_jwt = false

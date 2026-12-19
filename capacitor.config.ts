@@ -3,7 +3,7 @@ import type { CapacitorConfig } from '@capacitor/cli'
 const config: CapacitorConfig = {
   appId: 'co.ke.sokolink.marketplace',
   appName: 'SokoLink',
-  webDir: 'dist',
+  webDir: 'frontend/dist',
   server: { androidScheme: 'https' },
 }
 

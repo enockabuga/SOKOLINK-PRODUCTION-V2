@@ -1,0 +1,5 @@
+{
+  "nav": { "shop": "Shop", "customer": "Customer", "vendor": "Vendor", "rider": "Rider", "admin": "Admin", "login": "Log in", "search": "Search", "searchPlaceholder": "Search products, brands and vendors..." },
+  "shop": { "eyebrow": "Shop local. Deliver locally.", "title": "Everything you need,", "titleSecond": "closer than ever.", "description": "Discover products from trusted vendors across Kenya, with flexible delivery to your door.", "browse": "Shop now", "featured": "Popular near you", "fresh": "Fresh picks", "viewAll": "View all" },
+  "footer": { "tagline": "Kenya's community marketplace.", "privacy": "Privacy", "terms": "Terms", "help": "Help" }
+}

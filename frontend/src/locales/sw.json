@@ -1,0 +1,5 @@
+{
+  "nav": { "shop": "Duka", "customer": "Mteja", "vendor": "Muuzaji", "rider": "Mwendesha", "admin": "Usimamizi", "login": "Ingia", "search": "Tafuta", "searchPlaceholder": "Tafuta bidhaa, chapa na wauzaji..." },
+  "shop": { "eyebrow": "Nunua karibu nawe. Peleka karibu nawe.", "title": "Kila unachohitaji,", "titleSecond": "karibu zaidi.", "description": "Gundua bidhaa kutoka kwa wauzaji wanaoaminika kote Kenya, na uletewe hadi mlangoni.", "browse": "Nunua sasa", "featured": "Maarufu karibu nawe", "fresh": "Bidhaa mpya", "viewAll": "Tazama zote" },
+  "footer": { "tagline": "Soko la jamii la Kenya.", "privacy": "Faragha", "terms": "Masharti", "help": "Msaada" }
+}
